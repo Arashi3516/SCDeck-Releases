@@ -1,6 +1,16 @@
-# SCDeck Beta 4 · 数据与隐私 · Privacy
+# SCDeck 1.1.0 · 安装与隐私 · Setup and privacy
+
+## 安装与权限
+
+下载 `SCDeck-Setup.exe`。在下载目录运行 `Get-FileHash -Algorithm SHA256 .\SCDeck-Setup.exe`，核对发布页的校验值。安装器跟随 Windows 显示语言，也可切换中英文。同版本可修复安装。升级前请退出游戏和 SCDeck。
+
+此版本没有 Windows 发布者签名，系统可能显示「未知发布者」。安装器、主程序、语音识别和字幕翻译助手以管理员权限运行，视频播放器以普通权限运行。请用同一 Windows 账户确认，换账户会影响偏好和播放器。
+
+实验性一键调盾须单独确认，CIG 未明确批准这种动态按键映射。只看仪表时无需启用。请参阅 [RSI 用户条款](https://robertsspaceindustries.com/en/tos) 和 [SDK 使用条款](https://github.com/cig-oss/starcitizen-sdk/blob/sc-5.0.4/LICENSE)。
 
 ## 默认联网
+
+- **软件更新**　公开数据设为「自动」时，桌面版向 GitHub 检查新版本。检查时仅获取更新清单，不附带游戏、账号或战报数据。GitHub 和下载服务可见公网 IP。点下载才会获取安装包，应用会验证清单签名、文件大小和摘要。由你选择何时升级。切到「手动」也可以在设置里检查更新。
 
 - **公开数据**会按需更新 UEX、Star Citizen Wiki、CitizenHQ 与 RSI 的公开数据。对方可见 IP 等网络信息。你的位置、钱包、船型、搜索及货单在本机匹配。选择「设置 → 公开数据 → 手动」可停用自动刷新。
 - **读取战报**　战况雷达默认开启。识别到游戏服务器后，桌面端自动加入东京公共频道。每 15 秒读取一次，关闭航务台仍会刷新。在「设置 → 战况雷达」可关闭。每次读取或发送都会附带从游戏遥测中的服务器 ID 计算的匹配码。中继按码筛选，不接收原始服务器 ID。相同服务器会得到相同的码，中继能关联这些请求，也可能推断服务器。
@@ -19,6 +29,18 @@ Microsoft Edge WebView2 含 Microsoft Defender SmartScreen，会收集并向 Mic
 卸载会保留个人设置。删除方法、证书移除及运行权限见安装目录 `Before-Use.md`。请用[私密安全报告](https://github.com/Arashi3516/SCDeck-Releases/security/advisories/new)联系维护者。
 
 ## English
+
+### Setup and permissions
+
+Download `SCDeck-Setup.exe` and compare the published SHA-256 with `Get-FileHash -Algorithm SHA256 .\SCDeck-Setup.exe`. Setup follows your Windows display language and allows switching between English and Simplified Chinese. Run the same version again for repairs. Close the game and SCDeck before upgrading.
+
+The files have no Windows publisher signature. You may see an unknown publisher prompt. Setup, SCDeck, voice recognition and caption translation helpers run with administrator privileges. Video runs at standard user level. Confirm with the same Windows account so your settings and player remain available.
+
+Experimental shield input requires separate confirmation. CIG has not explicitly approved this dynamic key mapping. You can leave it off. Review the [RSI terms](https://robertsspaceindustries.com/en/tos) and [SDK license](https://github.com/cig-oss/starcitizen-sdk/blob/sc-5.0.4/LICENSE).
+
+### Network activity
+
+**Software updates.** When Public data is set to Auto, the desktop app requests a release manifest from GitHub. The check sends no game, account or report data. GitHub and its download service can see your IP address. SCDeck downloads the installer only on request and checks the manifest signature, file size and digest. You decide when to upgrade. You can still check for updates in Settings in Manual mode.
 
 SCDeck refreshes public data from UEX, Star Citizen Wiki, CitizenHQ and RSI as needed. These services see network information such as your IP. Location, wallet, ship, search and cargo matching stay local. Select **Settings → Public data → Manual** to stop automatic updates.
 
