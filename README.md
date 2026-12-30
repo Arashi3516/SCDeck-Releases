@@ -1,4 +1,4 @@
-# SCDeck 1.1.1
+# SCDeck 1.2.0
 
 把《星际公民》的仪表放到副屏或手机。起飞看护盾，途中查目的地战况，靠港按货单卸货。SCDeck 会随飞行阶段切换布局，每个场景都能自己排。
 
@@ -10,6 +10,12 @@
 2. 在游戏里开启 **Game Telemetry**，重启游戏。只看仪表时关闭 **Game Telemetry Actions**，保持一键调盾关闭，手机选「仅查看」。
 3. 打开 SCDeck，口令留空，点「连接游戏」。需要手填时请用遥测口令，别填账号密码。
 4. 想用手机时，让两台设备连上同一可信局域网，点「移动端」，按提示配对。
+
+## 底栏与夜视
+
+手机和竖屏上的底栏更矮了。按键保持一行，左右滑动或点箭头查看其余按键。高亮表示已开启，问号表示当前状态未知。
+
+开启 **Game Telemetry Actions** 后，支持夜视的座位会自动显示「夜视」，不占常用键名额。首次使用未收录的驾驶位或有人炮塔时，先在游戏里打开一次夜视。手机需要「查看和操作」权限。
 
 ## 选择布局
 
@@ -37,6 +43,10 @@ SCDeck puts your Star Citizen instruments, shield alerts and cargo list on a sec
 2. Enable **Game Telemetry** in Star Citizen and restart the game. For a read-only display, leave **Game Telemetry Actions** and experimental shield input off and keep the phone in view-only mode.
 3. Select **Connect game** with the passphrase blank. If prompted, use the telemetry passphrase. Never enter your RSI password.
 4. For a phone display, connect both devices to the same trusted network and start pairing on the PC.
+
+**Quick controls.** The shorter bar keeps one row in portrait mode. Swipe or tap the arrows to see more. A highlight means on. A question mark means the current state is unknown.
+
+**Night vision.** With **Game Telemetry Actions** enabled, compatible seats get an extra night vision button without using a saved slot. For an unlisted pilot seat or manned turret, first turn night vision on in the game. Phone controls require permission on the PC.
 
 **Layouts.** In the layout editor, select a scene and use the switch beside its name. Eight layouts are active by default. Turning off a scene keeps its widgets for later. Search the widget library by name, alias or abbreviation.
 
