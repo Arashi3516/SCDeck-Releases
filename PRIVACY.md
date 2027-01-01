@@ -1,4 +1,4 @@
-# SCDeck 1.3.0 · 安装与隐私 · Setup and privacy
+# SCDeck 1.3.1 · 安装与隐私 · Setup and privacy
 
 ## 安装与权限
 
