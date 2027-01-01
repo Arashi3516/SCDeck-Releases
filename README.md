@@ -1,4 +1,4 @@
-# SCDeck 1.2.0
+# SCDeck 1.2.1
 
 把《星际公民》的仪表放到副屏或手机。起飞看护盾，途中查目的地战况，靠港按货单卸货。SCDeck 会随飞行阶段切换布局，每个场景都能自己排。
 
@@ -7,9 +7,19 @@
 ## 第一次使用
 
 1. 退出游戏和旧版 SCDeck。核对发布页的 SHA-256，打开 `SCDeck-Setup.exe`。**Beta 用户只需手动升级这一次**，原来的布局和偏好会保留。
-2. 在游戏里开启 **Game Telemetry**，重启游戏。只看仪表时关闭 **Game Telemetry Actions**，保持一键调盾关闭，手机选「仅查看」。
+2. 在游戏里开启 **Game Telemetry**，重启游戏。只看仪表时关闭 **Game Telemetry Actions**，保持一键调盾关闭，手机选「只查看」。
 3. 打开 SCDeck，口令留空，点「连接游戏」。需要手填时请用遥测口令，别填账号密码。
 4. 想用手机时，让两台设备连上同一可信局域网，点「移动端」，按提示配对。
+
+## 一趟飞完，查收获、算材料
+
+在电脑上打开「航务台 → 账本」，开启「自动记录」。下次想知道一趟赚了多少，点开对应会话就能看。过去的蓝图可以点「导入历史」从同一角色的日志里找回。只有能确认获得的奖励才会记入收藏，日志不全的部分可以手动补记。
+
+在「资源 → 蓝图收藏」选一张蓝图，点「算材料」。填入要做的件数和手头已有的材料，就能看到还缺多少。
+
+## 手机查行情和战报
+
+手机选「只查看」就能查行情和同服战报。若想在锁屏时收到附近、目的地或任务目标的新危险战报，在手机「设置」打开「危险战报通知」。iPhone 请先添加到主屏幕，再从图标打开。通知可随时关闭。
 
 ## 底栏与夜视
 
@@ -20,6 +30,21 @@
 ## 选择布局
 
 点「编辑布局」选场景，在场景名旁切换「自动切换」。默认启用八套布局。关掉切换会保留你排好的组件。点组件库里的放大镜，可以用中文、英文或简称搜索。
+
+分享时点「布局码 → 复制」。收到代码后先选好场景和屏幕范围，粘贴查看预览，再点「应用到草稿 → 保存布局」。代码不含个人资料、按键和壁纸。
+
+## 紧急操作
+
+在飞行布局点「添加组件 → 紧急操作」。需要驾驶位和 **Game Telemetry Actions**。手机还需要在配对时单独开启「弹射与自毁」，旧配对不会自动获得权限。
+
+- **弹射**按满 1.5 秒就会发出请求，提前松开可取消。
+- **自毁**按满 3 秒后开始 3 秒倒计时。此时松手仍会发送，点「取消自毁」才能中止。
+
+误操作可能损失飞船和货物。发出后 SCDeck 无法撤回，请在游戏中确认结果。
+
+## 公屏字幕
+
+切到游戏公屏，打开「航务台 → 字幕 → 自动定位」。15 秒内切回游戏，再回到 SCDeck 核对选框。可拖动边缘微调，再点「应用并读取」。小字、亮背景和换行可能导致漏读或错译。请回到游戏核对地名、金额和操作指令。离开公屏前点「停止」。
 
 ## 过载失控倒计时
 
@@ -44,11 +69,26 @@ SCDeck puts your Star Citizen instruments, shield alerts and cargo list on a sec
 3. Select **Connect game** with the passphrase blank. If prompted, use the telemetry passphrase. Never enter your RSI password.
 4. For a phone display, connect both devices to the same trusted network and start pairing on the PC.
 
+**Logbook and blueprints.** Enable **Auto-record** in **Operations → Logbook** on the PC. Use **Import history** to recover sessions and confirmed blueprint rewards from the same character’s local logs. Missing entries can be marked manually. Select **Materials** in your blueprint collection and enter the quantity and materials on hand to see what you still need.
+
+**Phone.** View-only access includes market prices and reports for your shard. Enable **Threat notifications** in phone settings for new danger at your location, destination or mission target. On iPhone, open SCDeck from the Home Screen first. Turn notifications off at any time.
+
 **Quick controls.** The shorter bar keeps one row in portrait mode. Swipe or tap the arrows to see more. A highlight means on. A question mark means the current state is unknown.
 
 **Night vision.** With **Game Telemetry Actions** enabled, compatible seats get an extra night vision button without using a saved slot. For an unlisted pilot seat or manned turret, first turn night vision on in the game. Phone controls require permission on the PC.
 
 **Layouts.** In the layout editor, select a scene and use the switch beside its name. Eight layouts are active by default. Turning off a scene keeps its widgets for later. Search the widget library by name, alias or abbreviation.
+
+Use **Layout code** to copy a layout. Pick a scene and screen size before pasting a code. Review it in the editor before saving. The code leaves out personal data, controls and wallpaper.
+
+**Emergency.** Add this widget to a flight layout. You need the pilot seat and **Game Telemetry Actions**. Phones also need separate **Eject and self-destruct** permission when pairing. Existing pairings keep their previous permissions.
+
+- Hold **Eject** for 1.5 seconds to send the request. Release early to cancel.
+- Hold **Self-destruct** for 3 seconds to start a 3-second countdown. Releasing during the countdown still sends the request. Tap **Cancel** before time runs out.
+
+An accidental command can cost you your ship and cargo. SCDeck cannot recall a sent request. Check the outcome in the game.
+
+**Chat captions.** Switch to public chat. Select **Find chat** in Operations and return to the game within 15 seconds. Back in SCDeck, adjust the preview and select **Apply and read**. Small text, bright backgrounds and line breaks can cause omissions and mistranslations. Check locations, prices and instructions in the game. Stop capture before leaving public chat.
 
 **G-LOC countdown.** Enable it in **Connection options** to estimate G-force resistance from your most recent gear. Check the percentage against the one shown when you take your seat. You can enter it yourself. Keyboard pilots can enable flight key sensing to help identify the direction. The countdown appears on the flight widget only while piloting a ship. “If G acts down” assumes that downward load continues. This experimental option is off by default and lasts for one connection.
 
