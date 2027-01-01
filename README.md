@@ -1,8 +1,10 @@
-# SCDeck 1.2.1
+# SCDeck 1.3.0
 
 把《星际公民》的仪表放到副屏或手机。起飞看护盾，途中查目的地战况，靠港按货单卸货。SCDeck 会随飞行阶段切换布局，每个场景都能自己排。
 
 **[下载 Windows x64 安装程序](https://github.com/Arashi3516/SCDeck-Releases/releases/latest/download/SCDeck-Setup.exe)** · [版本说明和校验值](https://github.com/Arashi3516/SCDeck-Releases/releases/latest) · [安装与隐私](PRIVACY.md) · [问题反馈](https://github.com/Arashi3516/SCDeck-Releases/issues/new) · [私密安全报告](SECURITY.md)
+
+**升级提醒**　如果旧版保存过有效的公屏选框，连接并进入游戏后，字幕会自动开始读取。请先切到公开频道。不想自动读取时，在「航务台 → 字幕」点「关闭自动读取」。已开始读取时点「停止」。
 
 ## 第一次使用
 
@@ -16,6 +18,10 @@
 在电脑上打开「航务台 → 账本」，开启「自动记录」。下次想知道一趟赚了多少，点开对应会话就能看。过去的蓝图可以点「导入历史」从同一角色的日志里找回。只有能确认获得的奖励才会记入收藏，日志不全的部分可以手动补记。
 
 在「资源 → 蓝图收藏」选一张蓝图，点「算材料」。填入要做的件数和手头已有的材料，就能看到还缺多少。
+
+## 找商店和玩家挂单
+
+在「航务台 → 采购」按价格比较商店，选「清单齐全」只看清单上每件装备都有报价的商店。能确定当前位置时，可选「就近优先」或「仅限同星系」。「玩家挂单」可按卖家或地点搜索，筛选现货和明码标价的挂单。成交前请向卖家核实价格和库存。
 
 ## 手机查行情和战报
 
@@ -44,7 +50,13 @@
 
 ## 公屏字幕
 
-切到游戏公屏，打开「航务台 → 字幕 → 自动定位」。15 秒内切回游戏，再回到 SCDeck 核对选框。可拖动边缘微调，再点「应用并读取」。小字、亮背景和换行可能导致漏读或错译。请回到游戏核对地名、金额和操作指令。离开公屏前点「停止」。
+首次使用先切到游戏公屏，打开「航务台 → 字幕 → 自动定位」。15 秒内切回游戏，再回到 SCDeck 核对选框。拖动边缘避开输入栏，点「应用并读取」。下次连接并进入游戏后会自动沿用选框和语言。
+
+字幕显示发言者，只翻译正文。读到更完整的文字时会更新原消息，减少重影。请回游戏核对发言者、地名、金额和指令。识别前会尝试排除输入栏，边界判断有误时仍可能读到草稿。框内的私聊也可能被读取。画面、文字和译文只在本机处理，不上传。关闭航务台仍会读取。**离开公屏前点「停止」**，同时取消下次自动读取。
+
+## 游戏中文
+
+副屏字幕可独立使用。若已通过 SC 汉化盒子安装简中包，退出游戏后打开「设置 → 游戏中文」。选「仅公屏中文」可保留英文界面，显示用社区输入法发送的中文。选「全部中文」可启用原汉化包。点「确认更改」，下次启动游戏生效。卸载 SCDeck 前请选「关闭」并确认，撤销语言更改。详见[原包恢复说明](PRIVACY.md)。
 
 ## 过载失控倒计时
 
@@ -64,12 +76,16 @@ SCDeck puts your Star Citizen instruments, shield alerts and cargo list on a sec
 
 **[Download for Windows x64](https://github.com/Arashi3516/SCDeck-Releases/releases/latest/download/SCDeck-Setup.exe)** · [Release notes and SHA-256](https://github.com/Arashi3516/SCDeck-Releases/releases/latest) · [Setup and privacy](PRIVACY.md#english) · [Feedback](https://github.com/Arashi3516/SCDeck-Releases/issues/new) · [Private security reports](SECURITY.md)
 
+**Upgrading?** If an earlier version saved a valid chat frame, captions start automatically when you connect and enter the game. Switch to public chat first. To opt out, select **Turn off auto-start** in **Operations → Captions**, or **Stop** if already reading.
+
 1. Quit the game and SCDeck. Check the published SHA-256 and run `SCDeck-Setup.exe`. **Coming from a beta?** Upgrade manually once. Your layouts and preferences carry over.
 2. Enable **Game Telemetry** in Star Citizen and restart the game. For a read-only display, leave **Game Telemetry Actions** and experimental shield input off and keep the phone in view-only mode.
 3. Select **Connect game** with the passphrase blank. If prompted, use the telemetry passphrase. Never enter your RSI password.
 4. For a phone display, connect both devices to the same trusted network and start pairing on the PC.
 
 **Logbook and blueprints.** Enable **Auto-record** in **Operations → Logbook** on the PC. Use **Import history** to recover sessions and confirmed blueprint rewards from the same character’s local logs. Missing entries can be marked manually. Select **Materials** in your blueprint collection and enter the quantity and materials on hand to see what you still need.
+
+**Shop.** In **Operations → Shop**, compare stores by price or select **All items quoted** to see stores with a quote for every item on your list. When your location is known, you can choose **Nearest first** or **Same system only**. Search **Player listings** by seller or location and filter for stock and listed prices. Confirm prices and stock with the seller.
 
 **Phone.** View-only access includes market prices and reports for your shard. Enable **Threat notifications** in phone settings for new danger at your location, destination or mission target. On iPhone, open SCDeck from the Home Screen first. Turn notifications off at any time.
 
@@ -88,7 +104,11 @@ Use **Layout code** to copy a layout. Pick a scene and screen size before pastin
 
 An accidental command can cost you your ship and cargo. SCDeck cannot recall a sent request. Check the outcome in the game.
 
-**Chat captions.** Switch to public chat. Select **Find chat** in Operations and return to the game within 15 seconds. Back in SCDeck, adjust the preview and select **Apply and read**. Small text, bright backgrounds and line breaks can cause omissions and mistranslations. Check locations, prices and instructions in the game. Stop capture before leaving public chat.
+**Chat captions.** On first use, switch to public chat. Select **Operations → Captions → Find chat** and return to the game within 15 seconds. Back in SCDeck, adjust the frame to exclude the input field and select **Apply and read**. Captions resume with that frame and language the next time you connect and enter the game.
+
+Captions show the speaker and translate only the message. A clearer reading updates the same line to reduce duplicates. Check names, locations, amounts and instructions in the game. SCDeck tries to exclude the input field before recognition. It can misjudge the boundary and read drafts. It may also read private messages inside the frame. Images, text and translations stay on this PC. Closing Operations keeps captions running. Select **Stop** before leaving public chat to stop reading and disable auto-start.
+
+**Chinese in game.** Desktop captions work independently. If you have the Simplified Chinese pack from SC Toolbox, quit the game and open **Settings → Chinese in game**. **Public chat only** keeps the English interface and displays Chinese sent using the community input method. **Entire game** enables the original pack. Choose **Confirm change** and restart the game. Before uninstalling SCDeck, select **Off** and confirm to undo the changes. See [how the original pack is restored](PRIVACY.md#english).
 
 **G-LOC countdown.** Enable it in **Connection options** to estimate G-force resistance from your most recent gear. Check the percentage against the one shown when you take your seat. You can enter it yourself. Keyboard pilots can enable flight key sensing to help identify the direction. The countdown appears on the flight widget only while piloting a ship. “If G acts down” assumes that downward load continues. This experimental option is off by default and lasts for one connection.
 

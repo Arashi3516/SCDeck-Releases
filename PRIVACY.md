@@ -1,4 +1,4 @@
-# SCDeck 1.2.1 · 安装与隐私 · Setup and privacy
+# SCDeck 1.3.0 · 安装与隐私 · Setup and privacy
 
 ## 安装与权限
 
@@ -20,7 +20,7 @@
 
 ## 本机与可选功能
 
-应用在你连接时读取本机遥测口令，不另存口令。通过引导修改游戏配置须先确认。公屏识别、字幕翻译和按住说话默认关闭，在本机处理。启用快捷键时，应用在本机检查按键状态，不保存打字记录。视频快捷键只在播放器获得焦点时生效。短视频只在主动操作后打开，抖音与 TikTok 的登录资料按平台分开。
+应用在你连接时读取本机遥测口令，不另存口令。通过引导修改游戏配置须先确认。按住说话默认关闭，在本机处理。启用快捷键时，应用在本机检查按键状态，不保存打字记录。视频快捷键只在播放器获得焦点时生效。短视频只在主动操作后打开，抖音与 TikTok 的登录资料按平台分开。
 
 **过载失控倒计时**　开启后在本机读取 LIVE 的 Game.log。仅当本次启动尚未离开主菜单时，最多回看 7 天内最近 3 份同版本备份，核对同一角色的装备。每份日志上限 32 MiB。构建 13486822 使用内置装备表。其他版本在自动模式下可从 GitHub 获取匹配的公开物品表，网站可见 IP。精简表和版本在本机保存到被替换或清除，缓存有效期 24 小时。日志、装备和手填值不上传。换装后请核对入座读数，手填优先。
 
@@ -28,7 +28,13 @@
 
 **布局和制作**　布局码在本机生成和读取，只含来源场景、屏幕范围和组件布局。制作计划使用内置配方和手填的材料数量，在本机保存，无法确认游戏库存。
 
-**公屏字幕**　默认关闭。先切到公开频道。定位时在本机截取一帧完整游戏窗口供预览，连续读取时只识别框内文字。私聊也可能入镜。仅在 Windows 允许时尝试隐藏采集边框。画面、识别或粘贴的文字和译文不上传、不写盘。只保存取景框位置和大小。关闭航务台仍会读取。离开公屏前点「停止」，最近消息会一并清空，粘贴框另行清除。
+**公屏字幕**　首次使用需确认选区。开始读取后，下次连接并进入游戏时会自动沿用选区和语言。**旧版保存的有效选区也会启用自动读取。** 请先切到公开频道。关闭航务台仍会读取。离开公屏前点「停止」，清空最近消息并取消下次自动读取。未读取时可点「关闭自动读取」。粘贴框另行清除。
+
+定位时在本机截取一帧完整游戏窗口供预览，可能包含私聊和草稿。连续读取时只识别框内文字。SCDeck 会在识别前尝试排除输入栏，但可能误判边界，读到未发送的草稿。框内的私聊和小队消息也可能被当作公屏。仅在 Windows 允许时尝试隐藏采集边框。画面、识别或粘贴的文字和译文在本机处理，不上传、不写盘。只保存选区、语言和自动读取偏好。手机不接收字幕。
+
+**游戏中文**　副屏字幕可独立使用。SCDeck 不附带汉化包。使用本机已有的 SC 汉化盒子简中包时，退出游戏，在「设置 → 游戏中文」选择模式并点「确认更改」，才会写入 LIVE 的 `data/system.cfg`，下次启动游戏生效。其他工具管理的语言设置会保留。
+
+「仅公屏中文」将原简中包原样暂存在 LIVE 根目录，从本机 `Data.p4k` 只读提取英文文本表，结合简中包的社区输入法编码，在简中目录生成 `global.ini`。界面保留英文。切到「全部中文」会恢复并启用原包。「关闭」会撤销 SCDeck 的语言更改，移除未经改动的生成文件并恢复原包。若 SC 汉化盒子已安装新包，切换时优先保留新包，旧包仍暂存在 LIVE 根目录。**卸载 SCDeck 前请先选「关闭」并确认。**
 
 手机配对须核验证书，在电脑上确认后授权固定 14 天。只向已授权设备发送副屏所需数据。手机默认只查看。允许操作后，点按或长按滑选后松手可请求一次官方动作，不能模拟电脑按键。断开连接仍可重连，撤销请用「取消授权」。手机可查看同一分片的战报，无法发报。手机不会收到分片号、战报凭证、日志、账本或钱包余额。
 
@@ -78,7 +84,13 @@ The phone can read reports for your shard. It cannot send reports or access shar
 
 **Layouts and crafting**  SCDeck creates and reads layout codes offline. They contain only the source scene, screen scope and widget layout. Crafting plans use bundled recipes and quantities you enter. Plans stay on this device and cannot verify your in-game stock.
 
-**Chat captions**  Off by default. Switch to public chat first. Finding chat captures one full frame of the game window for a local preview. Regular reading recognizes only text inside the frame. Private messages may be visible. SCDeck tries to hide the capture border only if Windows allows it. Images, recognized or pasted text and translations stay in memory on this PC. Only the frame position and size are saved. Closing Operations leaves reading active. Select Stop before leaving public chat to end reading and clear recent messages. Clear pasted text separately.
+**Chat captions**  Confirm a frame on first use. Once started, captions resume with the same frame and language the next time you connect and enter the game. **A valid frame saved by an earlier version also enables auto-start.** Switch to public chat first. Closing Operations leaves reading active. Select **Stop** before leaving public chat to end reading, clear recent messages and disable auto-start. While idle, select **Turn off auto-start**. Clear pasted text separately.
+
+Finding chat captures one full frame of the game window for a local preview. It can include private messages and drafts. During continuous reading, SCDeck recognizes only text inside the frame. It tries to exclude the input field before recognition, but it can misjudge the boundary and read unsent drafts. It may also mistake private or party messages for public chat. SCDeck tries to hide the capture border only if Windows allows it. Images, recognized or pasted text and translations stay in memory on this PC. SCDeck never uploads them or writes them to disk. Only the frame geometry, language and auto-start preference are saved. Phones do not receive captions.
+
+**Chinese in game**  Desktop captions work independently. SCDeck does not include the language pack. To use the Simplified Chinese pack already installed by SC Toolbox, quit the game, select a mode in **Settings → Chinese in game** and choose **Confirm change**. Only then does SCDeck update `data/system.cfg` in your local LIVE installation. Changes take effect at the next game launch. SCDeck preserves language settings managed by other tools.
+
+**Public chat only** moves the original pack intact to the LIVE root folder. SCDeck reads the English text table from the local `Data.p4k` without modifying it and combines it with community input codes from the pack to create `global.ini` in the Simplified Chinese folder. The interface stays in English. **Entire game** restores and enables the original pack. **Off** undoes SCDeck’s language changes, removes the generated file if unchanged and restores the original pack. If SC Toolbox has installed a newer pack, SCDeck leaves it in place and keeps the earlier copy in the LIVE root folder. **Select Off and confirm before uninstalling SCDeck.**
 
 WebView2 includes Microsoft Defender SmartScreen, which collects and sends safety information to Microsoft. See the [Microsoft Privacy Statement](https://aka.ms/privacy) and [WebView2 data privacy](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/data-privacy#smartscreen).
 
