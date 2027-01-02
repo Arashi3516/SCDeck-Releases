@@ -1,4 +1,4 @@
-# SCDeck 1.3.1
+# SCDeck 1.3.2
 
 把《星际公民》的仪表放到副屏或手机。起飞看护盾，途中查目的地战况，靠港按货单卸货。SCDeck 会随飞行阶段切换布局，每个场景都能自己排。
 
@@ -52,7 +52,7 @@
 
 首次使用先切到游戏公屏，打开「航务台 → 字幕 → 自动定位」。15 秒内切回游戏，再回到 SCDeck 核对选框。拖动边缘避开输入栏，点「应用并读取」。下次连接并进入游戏后会自动沿用选框和语言。
 
-字幕会先合并同一位玩家的重复读数。译文在上，原文在下，读到更清晰的文字时会在原处更新。请回游戏核对发言者、地名、金额和指令。识别前会尝试排除输入栏，边界判断有误时仍可能读到草稿。框内的私聊也可能被读取。画面、文字和译文只在本机处理，不上传。关闭航务台仍会读取。**离开公屏前点「停止」**，同时取消下次自动读取。
+同一句话因换行、漏空格或昵称漏字被多次读到时，字幕会结合上下行判断是否重复。读到更清晰的版本后，在原处更新。相似昵称同时出现时，分别保留各自的发言。译文在上，原文在下。请回游戏核对发言者、地名、金额和指令。识别前会尝试排除输入栏，边界判断有误时仍可能读到草稿。框内的私聊也可能被读取。画面、文字和译文只在本机处理，不上传。关闭航务台仍会读取。**离开公屏前点「停止」**，同时取消下次自动读取。
 
 ## 游戏中文
 
@@ -106,7 +106,7 @@ An accidental command can cost you your ship and cargo. SCDeck cannot recall a s
 
 **Chat captions.** On first use, switch to public chat. Select **Operations → Captions → Find chat** and return to the game within 15 seconds. Back in SCDeck, adjust the frame to exclude the input field and select **Apply and read**. Captions resume with that frame and language the next time you connect and enter the game.
 
-Captions group repeated readings from the same speaker before translation. The translation appears above the original. A clearer reading updates the same line. Check names, locations, amounts and instructions in the game. SCDeck tries to exclude the input field before recognition. It can misjudge the boundary and read drafts. It may also read private messages inside the frame. Images, text and translations stay on this PC. Closing Operations keeps captions running. Select **Stop** before leaving public chat to stop reading and disable auto-start.
+Captions use nearby lines to recognize a message even if a word wraps, a space disappears or a letter drops out of a name. A clearer reading updates the same line. Similar names visible together keep separate entries. Translations appear above the original. Check names, locations, amounts and instructions in the game. SCDeck tries to exclude the input field before recognition. It can misjudge the boundary and read drafts. It may also read private messages inside the frame. Images, text and translations stay on this PC. Closing Operations keeps captions running. Select **Stop** before leaving public chat to stop reading and disable auto-start.
 
 **Chinese in game.** Desktop captions work independently. If you have the Simplified Chinese pack from SC Toolbox, quit the game and open **Settings → Chinese in game**. **Public chat only** keeps the English interface and displays Chinese sent using the community input method. **Entire game** enables the original pack. Choose **Confirm change** and restart the game. Before uninstalling SCDeck, select **Off** and confirm to undo the changes. See [how the original pack is restored](PRIVACY.md#english).
 

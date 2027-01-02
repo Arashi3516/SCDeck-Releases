@@ -1,4 +1,4 @@
-# SCDeck 1.3.1 · 安装与隐私 · Setup and privacy
+# SCDeck 1.3.2 · 安装与隐私 · Setup and privacy
 
 ## 安装与权限
 
@@ -30,7 +30,7 @@
 
 **公屏字幕**　首次使用需确认选区。开始读取后，下次连接并进入游戏时会自动沿用选区和语言。**旧版保存的有效选区也会启用自动读取。** 请先切到公开频道。关闭航务台仍会读取。离开公屏前点「停止」，清空最近消息并取消下次自动读取。未读取时可点「关闭自动读取」。粘贴框另行清除。
 
-定位时在本机截取一帧完整游戏窗口供预览，可能包含私聊和草稿。连续读取时只识别框内文字。SCDeck 会在识别前尝试排除输入栏，但可能误判边界，读到未发送的草稿。框内的私聊和小队消息也可能被当作公屏。仅在 Windows 允许时尝试隐藏采集边框。画面、识别或粘贴的文字和译文在本机处理，不上传、不写盘。只保存选区、语言和自动读取偏好。手机不接收字幕。
+定位时在本机截取一帧完整游戏窗口供预览，可能包含私聊和草稿。连续读取时只识别框内文字。SCDeck 会在识别前尝试排除输入栏，但可能误判边界，读到未发送的草稿。框内的私聊和小队消息也可能被当作公屏。仅在 Windows 允许时尝试隐藏采集边框。画面、识别或粘贴的文字和译文在本机处理，不上传、不写盘。为避免重复翻译，当前语言的翻译模型会在本机内存中暂存最多 12 条结果，仅在 15 秒内复用相同输入的结果。只保存选区、语言和自动读取偏好。手机不接收字幕。
 
 **游戏中文**　副屏字幕可独立使用。SCDeck 不附带汉化包。使用本机已有的 SC 汉化盒子简中包时，退出游戏，在「设置 → 游戏中文」选择模式并点「确认更改」，才会写入 LIVE 的 `data/system.cfg`，下次启动游戏生效。其他工具管理的语言设置会保留。
 
@@ -86,7 +86,7 @@ The phone can read reports for your shard. It cannot send reports or access shar
 
 **Chat captions**  Confirm a frame on first use. Once started, captions resume with the same frame and language the next time you connect and enter the game. **A valid frame saved by an earlier version also enables auto-start.** Switch to public chat first. Closing Operations leaves reading active. Select **Stop** before leaving public chat to end reading, clear recent messages and disable auto-start. While idle, select **Turn off auto-start**. Clear pasted text separately.
 
-Finding chat captures one full frame of the game window for a local preview. It can include private messages and drafts. During continuous reading, SCDeck recognizes only text inside the frame. It tries to exclude the input field before recognition, but it can misjudge the boundary and read unsent drafts. It may also mistake private or party messages for public chat. SCDeck tries to hide the capture border only if Windows allows it. Images, recognized or pasted text and translations stay in memory on this PC. SCDeck never uploads them or writes them to disk. Only the frame geometry, language and auto-start preference are saved. Phones do not receive captions.
+Finding chat captures one full frame of the game window for a local preview. It can include private messages and drafts. During continuous reading, SCDeck recognizes only text inside the frame. It tries to exclude the input field before recognition, but it can misjudge the boundary and read unsent drafts. It may also mistake private or party messages for public chat. SCDeck tries to hide the capture border only if Windows allows it. Images, recognized or pasted text and translations stay in memory on this PC. SCDeck never uploads them or writes them to disk. To avoid translating the same text twice, the active language model keeps up to 12 results in local memory. It reuses a result only for identical input within 15 seconds. Only the frame geometry, language and auto-start preference are saved. Phones do not receive captions.
 
 **Chinese in game**  Desktop captions work independently. SCDeck does not include the language pack. To use the Simplified Chinese pack already installed by SC Toolbox, quit the game, select a mode in **Settings → Chinese in game** and choose **Confirm change**. Only then does SCDeck update `data/system.cfg` in your local LIVE installation. Changes take effect at the next game launch. SCDeck preserves language settings managed by other tools.
 
